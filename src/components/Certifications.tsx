@@ -18,15 +18,14 @@ export default function Certifications() {
  const [index, setIndex] = useState(0);
  const change = (step: number) => setIndex(current => (current + step + cards.length) % cards.length);
  return <div className="certifications-carousel">
-   <div className="section-title"><h2>Always learning.<br/><em>Always building.</em></h2><p>Certifications & coursework<br/>Drag, swipe or use the arrows to explore.</p></div>
-   <WarpCarousel cards={cards} index={index} onIndexChange={setIndex} autoplay={false} step={1}
+   <div className="certifications-heading"><h2>Always learning.<br/><em>Always building.</em></h2><p>Certifications & coursework across product, AI and analytics.</p></div>
+   <WarpCarousel cards={cards} index={index} onIndexChange={setIndex} autoplay={false} step={1} warp={0.12} glow="#f9f9ed"
      background="#f9f9ed" ariaLabel="Certifications and coursework" className="certification-warp"
-     style={{height:'clamp(420px, 60vw, 680px)', aspectRatio:'auto', borderRadius:16}} />
+     style={{height:'clamp(360px, calc(100cqh - 290px), 720px)', minHeight:360, aspectRatio:'auto', borderRadius:0}} />
    <div className="certification-controls">
      <button onClick={() => change(-1)} aria-label="Previous certification">←</button>
      <span>{String(index + 1).padStart(2,'0')} / {cards.length}</span>
      <button onClick={() => change(1)} aria-label="Next certification">→</button>
    </div>
-   <p className="certification-source">Resume-listed certifications & coursework. Cards are learning summaries, not certificate scans.</p>
  </div>;
 }

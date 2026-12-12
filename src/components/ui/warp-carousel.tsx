@@ -1168,8 +1168,8 @@ export function WarpCarousel({
       H = Math.max(2, Math.round(r.height * dpr));
       if (canvas.width !== W) canvas.width = W;
       if (canvas.height !== H) canvas.height = H;
-      // the 720 unit stage fills the width; short, wide boxes shrink it so the cards always fit the height
-      unit = Math.min(W / 720, H / 440);
+      // A tighter stage enlarges the front card; share this geometry with drag/click hit testing.
+      unit = Math.min(W / 600, H / 360);
       const want = Math.min(512, Math.max(256, Math.round(CW * unit * 1.25)));
       if (want !== texW) paintAll(want);
     };
@@ -1401,7 +1401,7 @@ export function WarpCarousel({
     const L = live.current;
     if (L.mode !== "drag") return;
     const r = wrapRef.current!.getBoundingClientRect();
-    const unitCss = Math.min(r.width / 720, r.height / 440);
+    const unitCss = Math.min(r.width / 600, r.height / 360);
     const now = performance.now() / 1000;
     const P = L.dragP - (e.clientX - L.dragX) / (unitCss * 300);
     const dt = Math.max(1 / 240, now - L.lastT);
@@ -1419,7 +1419,7 @@ export function WarpCarousel({
     if (!L.moved) {
       L.mode = "rest";
       const r = wrapRef.current!.getBoundingClientRect();
-      const u = (e.clientX - r.left - r.width / 2) / Math.min(r.width / 720, r.height / 440);
+      const u = (e.clientX - r.left - r.width / 2) / Math.min(r.width / 600, r.height / 360);
       if (u > 168) request(lastIndex.current + 1);
       else if (u < -168) request(lastIndex.current - 1);
       return;

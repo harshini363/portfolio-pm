@@ -1,8 +1,8 @@
 import { Children, isValidElement, useCallback, useEffect, useRef, useState, type ReactNode } from 'react';
 import { AnimatePresence, motion, useReducedMotion } from 'motion/react';
 
-const pages = ['home', 'about', 'work', 'case-studies', 'certifications', 'skills', 'contact'];
-const names = ['Portfolio', 'Introduction', 'Experience', 'Case studies', 'Certifications', 'Beyond the brief', 'Contact'];
+const pages = ['home', 'about', 'work', 'case-studies', 'certifications', 'contact'];
+const names = ['Portfolio', 'Introduction', 'Experience', 'Case studies', 'Certifications', 'Contact'];
 const hashIndex = () => Math.max(0, pages.indexOf(window.location.hash.slice(1)));
 
 export default function PageDeck({ children }: { children: ReactNode }) {

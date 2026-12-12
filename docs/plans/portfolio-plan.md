@@ -58,3 +58,12 @@ Expanded the blue canvas to the full page viewport. Removed the outer section la
 
 ## Unified introduction
 Removed section metadata and crowd UI chrome. Stacked the heading, biography and crowd on one cream background; relocated education to Beyond the Brief. Kept attribution in source and README, and retained automatic reduced-motion and offscreen pausing.
+
+## Work experience redesign
+The user approved a custom scroll-reveal grid after Skiper104 proved unavailable through the public registry (official component is Pro-only). Implemented original viewport-entry reveals using the existing Motion dependency. Removed work-section metadata, adopted the introduction's cream background and centered title, and grouped resume evidence and results into two responsive cards. TypeScript and production build pass. Browser interaction and visual verification remain pending.
+
+## Seamless certifications page
+Removed section metadata and the separate source caption, centered the heading, and expanded the borderless carousel across the cream page surface. Kept dates and learning details on each card and retained carousel navigation controls. Height responds to the page viewport; short screens preserve scrolling.
+
+## Certification carousel visual refinement
+Matched the glow override to the page background to eliminate colored top/bottom bands. Reduced lens warp to 0.12, enlarged front-card geometry with corresponding drag/click coordinate updates, and constrained the carousel to 1100px with soft outer-edge masking so distorted side cards occupy less of wide screens.

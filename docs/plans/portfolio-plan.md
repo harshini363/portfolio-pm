@@ -67,3 +67,6 @@ Removed section metadata and the separate source caption, centered the heading, 
 
 ## Certification carousel visual refinement
 Matched the glow override to the page background to eliminate colored top/bottom bands. Reduced lens warp to 0.12, enlarged front-card geometry with corresponding drag/click coordinate updates, and constrained the carousel to 1100px with soft outer-edge masking so distorted side cards occupy less of wide screens.
+
+## Editorial hero implementation
+Applied the customized hero prompt at user request. Replaced only the home page with a portrait-free editorial layout using Harshini's name, biography, two interactive dossiers, product-thinking notes and existing profile links. Retained the app header and six-page navigation. Adapted the reference's hinged-cover structure and abstract SVG art; used scoped CSS and existing Motion rather than adding a Tailwind reset or icon dependency. Typecheck and build pass. Browser verified desktop/mobile rendering and key interactions; fixed cover depth and mobile spread clipping found during inspection. Other viewport sizes and system reduced-motion behavior remain unverified in-browser.

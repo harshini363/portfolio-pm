@@ -43,3 +43,10 @@ The introduction uses a continuous cream background, stacked heading and biograp
 
 ## Work experience reveal grid
 `src/components/WorkExperience.tsx` is an original Motion-based implementation, authorized after the requested Skiper104 public registry returned 404 and its official page identified it as Pro-only. No Pro source is bundled. The seamless cream work page has a centered heading, two resume-backed experience cards, and company-specific results. Cards reveal on viewport entry with perspective, vertical movement and a clipping mask; reduced-motion users see static content. Desktop uses two columns; narrower screens stack cards and preserve internal page scrolling.
+
+## Editorial hero
+`src/components/HarshiniHero.tsx` replaces the folder hero with oversized name typography, manually selectable project dossiers and short product-thinking notes. `src/data/hero.ts` holds the content; `src/components/harshini-hero.css` isolates the layout. Hardcover interaction and the two abstract cover illustrations are adapted from the user-supplied Elias reference. The composition deliberately omits the unrelated author portrait, uses the existing fonts and Motion dependency, and retains the global header and PageDeck.
+
+The opening ink reveal plays once per app session; notes type once per selection instead of cycling indefinitely. Reduced-motion users see static text. A seal click changes local visual state only. Project covers open independently of the case-study navigation link. Resume, LinkedIn and email links use existing profile data.
+
+Verified TypeScript and production build. Browser checks covered 1440×900 desktop, 390×844 mobile, both dossier selections, open/close and Escape, note selection, case-study navigation and browser Back. No console errors were observed. Additional tablet, very short viewport and OS reduced-motion testing remain manual checks.

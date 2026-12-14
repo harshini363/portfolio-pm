@@ -102,7 +102,7 @@ function ProductNote() {
  },[message,reduce]);
  return <aside className="hh-note" aria-label="A note on product thinking">
   <div className="hh-note-top"><span>A NOTE ON<br/>PRODUCT THINKING</span><span className="hh-note-stamp" aria-hidden="true">HA<br/><small>PRODUCT NOTES</small></span></div>
-  <p className="hh-greeting">Start with a<br/>good question.</p>
+  <p className="hh-greeting">Start with a <br/>good question.</p>
   <div className="hh-note-message"><span aria-hidden="true">{reduce?message:message.slice(0,characters)}{!reduce && characters<message.length && <span className="hh-caret">|</span>}</span><span className="sr-only">{message}</span></div>
   <div className="hh-note-bottom"><span>Note 0{index+1} / 04</span><button type="button" aria-label="Next product-thinking note" onClick={()=>{setSealed(false);setIndex((index+1)%hero.notes.length);}}>Next thought ↗</button></div>
   <button type="button" className={`hh-seal ${sealed?'is-sealed':''}`} onClick={()=>setSealed(!sealed)} aria-pressed={sealed}><span className="hh-wax" aria-hidden="true">HA</span><span>{sealed?'A thought to build on':'Keep this thought'}</span></button>
